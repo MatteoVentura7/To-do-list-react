@@ -1,5 +1,4 @@
-import Header from "./components/Header";
-import Main from "./components/Main";
+import MainPage from "./pages/MainPage"
 
 function App() {
  
@@ -7,8 +6,7 @@ function App() {
   return (
     <>
         <div>
-        <Header />
-        <Main />
+          <MainPage />
       </div>
     </>
   )
